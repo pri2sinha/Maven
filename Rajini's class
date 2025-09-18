@@ -1,0 +1,16 @@
+ 1  yum install java-1.8.0-openjdk maven git -y
+    2  git --version
+    3  mvn -v
+    4  git clone https://github.com/pri2sinha/boxfuse-sample-java-war-hello2.git
+    5  ls
+    6  cd boxfuse-sample-java-war-hello2/
+    7  ls
+    8  mvn clean package
+    9  ls
+   10  cd target/
+   11  ls
+   12  cd hello-1.0/
+   13  ls
+   14  cd...
+   15  cd ..
+   16  history
